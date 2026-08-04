@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+Thumbs.db
+nul
+
+# Editor
+.vscode/
+.idea/
+
+# Claude / agent scratch (per-repo)
+.claude/settings.local.json
+.scratch/

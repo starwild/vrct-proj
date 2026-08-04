@@ -1,0 +1,4 @@
+[submodule "context/VRCT"]
+	path = context/VRCT
+	url = https://github.com/starwild/VRCT.git
+	branch = develop
